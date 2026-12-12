@@ -1,0 +1,17 @@
+{
+  "name": "saucedemo-cypress",
+  "version": "1.0.0",
+  "description": "Testes automatizados E2E do SauceDemo com Cypress e TypeScript",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "keywords": ["cypress", "typescript", "qa", "testes-automatizados", "e2e"],
+  "author": "Miguel Leal",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.5.1",
+    "typescript": "^7.0.2"
+  }
+}

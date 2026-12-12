@@ -1,0 +1,16 @@
+{
+  "usuarioPadrao": "standard_user",
+  "senhaPadrao": "secret_sauce",
+
+  "usuarioProblem": "problem_user",
+  "usuarioPerformance": "performance_glitch_user",
+  "usuarioError": "error_user",
+  "usuarioVisual": "visual_user",
+
+    "checkout": {
+      "nome":"Miguel",
+      "sobrenome":"Leal",
+      "cep": "08900-000"
+
+    }
+}
