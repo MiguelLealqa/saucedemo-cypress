@@ -95,11 +95,9 @@ O mapa reúne os 56 cenários do projeto, escritos em Gherkin e organizados por 
 
 [Mapa de testes](docs/mapa-de-testes.md)
 
-## Autor
+## Autor e contato
 
 Miguel Leal - QA
-
-## Contato
 
 Feedback ou dúvida sobre o projeto? Entre em contato comigo:
 
