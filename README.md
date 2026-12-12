@@ -98,3 +98,11 @@ O mapa reúne os 56 cenários do projeto, escritos em Gherkin e organizados por 
 ## Autor
 
 Miguel Leal - QA
+
+## Contato
+
+Feedback ou dúvida sobre o projeto? Entre em contato comigo:
+
+- Email: [miguellealqa@gmail.com](mailto:miguellealqa@gmail.com)
+- WhatsApp: [(12) 98224-3361](https://wa.me/5512982243361)
+- LinkedIn: [Miguel Leal](https://www.linkedin.com/in/miguel-lealqa/)
