@@ -16,6 +16,10 @@ Durante o estudo, usei um agente de IA como apoio para tirar dúvidas sobre coma
 
 Os testes pulados são bugs reais encontrados na aplicação, documentados com `it.skip` e comentário detalhado no código. A suíte fica verde e cada bug continua registrado até ser corrigido.
 
+## Vídeo de apresentação
+
+Assista à apresentação do projeto no YouTube: [clique aqui para assistir](https://youtu.be/hv7Nq5uy-wY)
+
 ## Módulos cobertos
 
 - 01 Login: login válido, campos em branco, usuário inexistente, senha inválida, usuário bloqueado, logout e acesso direto ao inventário
